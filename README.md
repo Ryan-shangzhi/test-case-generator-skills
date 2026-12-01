@@ -1,5 +1,7 @@
 # 测试用例生成 Skills
 
+![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![Python](https://img.shields.io/badge/python-3.x-green) ![Skills](https://img.shields.io/badge/skills-2-orange)
+
 把「写测试用例」这件事拆成可执行、可追溯、可交付的工作流，封装成两个可直接安装使用的 Skill。
 
 两个 Skill 面向不同代际的被测对象：**传统软件功能** 与 **AI Agent**。后者不是给按钮表单写用例，而是给"会调工具、会查知识库、有安全护栏的智能体"写回归用例与效果评测集。
