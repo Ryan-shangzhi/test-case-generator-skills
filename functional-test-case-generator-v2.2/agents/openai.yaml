@@ -1,0 +1,3 @@
+interface:
+  display_name: "AI Agent 测试用例生成 2.2"
+  short_description: "从 Persona、工具、知识库、护栏、用户故事出发，生成功能回归用例与 AI 效果评测用例，交付 Excel 与可导入评测平台的 JSONL"

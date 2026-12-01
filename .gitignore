@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 交付产物（示例输出不入库）
+out/
+*.xlsx
+*.jsonl
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
